@@ -1,0 +1,442 @@
+{ 
+  "@context" : "http://environment.data.gov.uk/flood-monitoring/meta/context.jsonld" ,
+  "meta" : { 
+    "publisher" : "Environment Agency" ,
+    "licence" : "http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/" ,
+    "documentation" : "http://environment.data.gov.uk/flood-monitoring/doc/reference" ,
+    "version" : "0.9" ,
+    "comment" : "Status: Beta service" ,
+    "hasFormat" : [ "http://environment.data.gov.uk/flood-monitoring/id/stations.csv?lat=53.369771&long=-1.474261&dist=5", "http://environment.data.gov.uk/flood-monitoring/id/stations.rdf?lat=53.369771&long=-1.474261&dist=5", "http://environment.data.gov.uk/flood-monitoring/id/stations.ttl?lat=53.369771&long=-1.474261&dist=5", "http://environment.data.gov.uk/flood-monitoring/id/stations.html?lat=53.369771&long=-1.474261&dist=5" ]
+  }
+   ,
+  "items" : [ { 
+    "@id" : "http://environment.data.gov.uk/flood-monitoring/id/stations/L0414" ,
+    "RLOIid" : "8339" ,
+    "catchmentName" : "Don and Rother" ,
+    "dateOpened" : "2005-12-09" ,
+    "easting" : 431941 ,
+    "gridReference" : "SK3194185767" ,
+    "label" : "Sheffield Oakbrook Road" ,
+    "lat" : 53.367798 ,
+    "long" : -1.521432 ,
+    "measures" : [ { 
+      "@id" : "http://environment.data.gov.uk/flood-monitoring/id/measures/L0414-level-stage-i-15_min-m" ,
+      "parameter" : "level" ,
+      "parameterName" : "Water Level" ,
+      "period" : 900 ,
+      "qualifier" : "Stage" ,
+      "unitName" : "m"
+    }
+     ] ,
+    "northing" : 385767 ,
+    "notation" : "L0414" ,
+    "riverName" : "Porter Brook" ,
+    "stageScale" : "http://environment.data.gov.uk/flood-monitoring/id/stations/L0414/stageScale" ,
+    "stationReference" : "L0414" ,
+    "status" : "http://environment.data.gov.uk/flood-monitoring/def/core/statusActive" ,
+    "town" : "Sheffield" ,
+    "wiskiID" : "L0414"
+  }
+  , { 
+    "@id" : "http://environment.data.gov.uk/flood-monitoring/id/stations/L0405" ,
+    "RLOIid" : "8308" ,
+    "catchmentName" : "Don and Rother" ,
+    "dateOpened" : "1998-01-16" ,
+    "easting" : 434440 ,
+    "gridReference" : "SK344839" ,
+    "label" : "Sheffield Centenary Works" ,
+    "lat" : 53.351517 ,
+    "long" : -1.484072 ,
+    "measures" : [ { 
+      "@id" : "http://environment.data.gov.uk/flood-monitoring/id/measures/L0405-level-stage-i-15_min-m" ,
+      "parameter" : "level" ,
+      "parameterName" : "Water Level" ,
+      "period" : 900 ,
+      "qualifier" : "Stage" ,
+      "unitName" : "m"
+    }
+     ] ,
+    "northing" : 383973 ,
+    "notation" : "L0405" ,
+    "riverName" : "River Sheaf" ,
+    "stageScale" : "http://environment.data.gov.uk/flood-monitoring/id/stations/L0405/stageScale" ,
+    "stationReference" : "L0405" ,
+    "status" : "http://environment.data.gov.uk/flood-monitoring/def/core/statusActive" ,
+    "town" : "Sheffield" ,
+    "wiskiID" : "L0405"
+  }
+  , { 
+    "@id" : "http://environment.data.gov.uk/flood-monitoring/id/stations/L0407" ,
+    "RLOIid" : "8299" ,
+    "catchmentName" : "Don and Rother" ,
+    "dateOpened" : "2003-09-23" ,
+    "easting" : 432321 ,
+    "gridReference" : "SK323811" ,
+    "label" : "Dore Twenty Well Lane" ,
+    "lat" : 53.326618 ,
+    "long" : -1.516187 ,
+    "measures" : [ { 
+      "@id" : "http://environment.data.gov.uk/flood-monitoring/id/measures/L0407-level-stage-i-15_min-m" ,
+      "parameter" : "level" ,
+      "parameterName" : "Water Level" ,
+      "period" : 900 ,
+      "qualifier" : "Stage" ,
+      "unitName" : "m"
+    }
+     ] ,
+    "northing" : 381188 ,
+    "notation" : "L0407" ,
+    "riverName" : "River Sheaf" ,
+    "stageScale" : "http://environment.data.gov.uk/flood-monitoring/id/stations/L0407/stageScale" ,
+    "stationReference" : "L0407" ,
+    "status" : "http://environment.data.gov.uk/flood-monitoring/def/core/statusActive" ,
+    "town" : "Dore" ,
+    "wiskiID" : "L0407"
+  }
+  , { 
+    "@id" : "http://environment.data.gov.uk/flood-monitoring/id/stations/F0605" ,
+    "RLOIid" : "8090" ,
+    "catchmentName" : "Don and Rother" ,
+    "dateOpened" : "1966-01-01" ,
+    "easting" : 438925 ,
+    "gridReference" : "SK3892590945" ,
+    "label" : "Hadfields" ,
+    "lat" : 53.413872 ,
+    "long" : -1.415842 ,
+    "measures" : [ { 
+      "@id" : "http://environment.data.gov.uk/flood-monitoring/id/measures/F0605-level-stage-i-15_min----" ,
+      "parameter" : "level" ,
+      "parameterName" : "Water Level" ,
+      "period" : 900 ,
+      "qualifier" : "Stage" ,
+      "unitName" : "---"
+    }
+    , { 
+      "@id" : "http://environment.data.gov.uk/flood-monitoring/id/measures/F0605-level-stage-i-15_min-m" ,
+      "parameter" : "level" ,
+      "parameterName" : "Water Level" ,
+      "period" : 900 ,
+      "qualifier" : "Stage" ,
+      "unitName" : "m"
+    }
+     ] ,
+    "northing" : 390945 ,
+    "notation" : "F0605" ,
+    "riverName" : "River Don" ,
+    "stageScale" : "http://environment.data.gov.uk/flood-monitoring/id/stations/F0605/stageScale" ,
+    "stationReference" : "F0605" ,
+    "status" : "http://environment.data.gov.uk/flood-monitoring/def/core/statusActive" ,
+    "town" : "Tinsley" ,
+    "wiskiID" : "F0605"
+  }
+  , { 
+    "@id" : "http://environment.data.gov.uk/flood-monitoring/id/stations/F0402" ,
+    "RLOIid" : "8099" ,
+    "catchmentName" : "Don and Rother" ,
+    "dateOpened" : "1981-01-08" ,
+    "easting" : 435750 ,
+    "label" : "Highfield" ,
+    "lat" : 53.373245 ,
+    "long" : -1.46412 ,
+    "measures" : [ { 
+      "@id" : "http://environment.data.gov.uk/flood-monitoring/id/measures/F0402-level-stage-i-15_min-m" ,
+      "parameter" : "level" ,
+      "parameterName" : "Water Level" ,
+      "period" : 900 ,
+      "qualifier" : "Stage" ,
+      "unitName" : "m"
+    }
+     ] ,
+    "northing" : 386400 ,
+    "notation" : "F0402" ,
+    "riverName" : "River Sheaf" ,
+    "stageScale" : "http://environment.data.gov.uk/flood-monitoring/id/stations/F0402/stageScale" ,
+    "stationReference" : "F0402" ,
+    "status" : "http://environment.data.gov.uk/flood-monitoring/def/core/statusActive" ,
+    "town" : "Sheffield" ,
+    "wiskiID" : "F0402"
+  }
+  , { 
+    "@id" : "http://environment.data.gov.uk/flood-monitoring/id/stations/L0410" ,
+    "RLOIid" : "8340" ,
+    "catchmentName" : "Don and Rother" ,
+    "dateOpened" : "1996-03-31" ,
+    "easting" : 435791 ,
+    "gridReference" : "SK3579186815" ,
+    "label" : "Sheffield Station" ,
+    "lat" : 53.376972 ,
+    "long" : -1.463457 ,
+    "measures" : [ { 
+      "@id" : "http://environment.data.gov.uk/flood-monitoring/id/measures/L0410-level-stage-i-15_min----" ,
+      "parameter" : "level" ,
+      "parameterName" : "Water Level" ,
+      "period" : 900 ,
+      "qualifier" : "Stage" ,
+      "unitName" : "---"
+    }
+    , { 
+      "@id" : "http://environment.data.gov.uk/flood-monitoring/id/measures/L0410-level-stage-i-15_min-m" ,
+      "parameter" : "level" ,
+      "parameterName" : "Water Level" ,
+      "period" : 900 ,
+      "qualifier" : "Stage" ,
+      "unitName" : "m"
+    }
+     ] ,
+    "northing" : 386815 ,
+    "notation" : "L0410" ,
+    "riverName" : "Porter Brook" ,
+    "stageScale" : "http://environment.data.gov.uk/flood-monitoring/id/stations/L0410/stageScale" ,
+    "stationReference" : "L0410" ,
+    "status" : "http://environment.data.gov.uk/flood-monitoring/def/core/statusActive" ,
+    "town" : "Sheffield" ,
+    "wiskiID" : "L0410"
+  }
+  , { 
+    "@id" : "http://environment.data.gov.uk/flood-monitoring/id/stations/L0607" ,
+    "RLOIid" : "8248" ,
+    "catchmentName" : "Don and Rother" ,
+    "dateOpened" : "2000-05-22" ,
+    "easting" : 435842 ,
+    "gridReference" : "SK3584187747" ,
+    "label" : "Sheffield Lady's Bridge" ,
+    "lat" : 53.385355 ,
+    "long" : -1.462585 ,
+    "measures" : [ { 
+      "@id" : "http://environment.data.gov.uk/flood-monitoring/id/measures/L0607-level-stage-i-15_min-m" ,
+      "parameter" : "level" ,
+      "parameterName" : "Water Level" ,
+      "period" : 900 ,
+      "qualifier" : "Stage" ,
+      "unitName" : "m"
+    }
+     ] ,
+    "northing" : 387748 ,
+    "notation" : "L0607" ,
+    "riverName" : "River Don" ,
+    "stageScale" : "http://environment.data.gov.uk/flood-monitoring/id/stations/L0607/stageScale" ,
+    "stationReference" : "L0607" ,
+    "status" : "http://environment.data.gov.uk/flood-monitoring/def/core/statusActive" ,
+    "town" : "Sheffield" ,
+    "wiskiID" : "L0607"
+  }
+  , { 
+    "@id" : "http://environment.data.gov.uk/flood-monitoring/id/stations/F0513" ,
+    "RLOIid" : "8249" ,
+    "catchmentName" : "Don and Rother" ,
+    "dateOpened" : "2001-10-08" ,
+    "easting" : 430174 ,
+    "gridReference" : "SK3017489542" ,
+    "label" : "Loxley Rowell Bridge" ,
+    "lat" : 53.401832 ,
+    "long" : -1.547627 ,
+    "measures" : [ { 
+      "@id" : "http://environment.data.gov.uk/flood-monitoring/id/measures/F0513-level-stage-i-15_min-m" ,
+      "parameter" : "level" ,
+      "parameterName" : "Water Level" ,
+      "period" : 900 ,
+      "qualifier" : "Stage" ,
+      "unitName" : "m"
+    }
+     ] ,
+    "northing" : 389542 ,
+    "notation" : "F0513" ,
+    "riverName" : "River Loxley" ,
+    "stageScale" : "http://environment.data.gov.uk/flood-monitoring/id/stations/F0513/stageScale" ,
+    "stationReference" : "F0513" ,
+    "status" : "http://environment.data.gov.uk/flood-monitoring/def/core/statusActive" ,
+    "town" : "Loxley" ,
+    "wiskiID" : "F0513"
+  }
+  , { 
+    "@id" : "http://environment.data.gov.uk/flood-monitoring/id/stations/L0401" ,
+    "RLOIid" : "9040" ,
+    "catchmentName" : "Don and Rother" ,
+    "dateOpened" : "1996-03-31" ,
+    "easting" : 435820 ,
+    "label" : "Sheffield Sheaf Screen" ,
+    "lat" : 53.373959 ,
+    "long" : -1.463059 ,
+    "measures" : [ { 
+      "@id" : "http://environment.data.gov.uk/flood-monitoring/id/measures/L0401-level-downstage-i-15_min----" ,
+      "parameter" : "level" ,
+      "parameterName" : "Water Level" ,
+      "period" : 900 ,
+      "qualifier" : "Downstream Stage" ,
+      "unitName" : "---"
+    }
+    , { 
+      "@id" : "http://environment.data.gov.uk/flood-monitoring/id/measures/L0401-level-downstage-i-15_min-m" ,
+      "parameter" : "level" ,
+      "parameterName" : "Water Level" ,
+      "period" : 900 ,
+      "qualifier" : "Downstream Stage" ,
+      "unitName" : "m"
+    }
+    , { 
+      "@id" : "http://environment.data.gov.uk/flood-monitoring/id/measures/L0401-level-stage-i-15_min----" ,
+      "parameter" : "level" ,
+      "parameterName" : "Water Level" ,
+      "period" : 900 ,
+      "qualifier" : "Stage" ,
+      "unitName" : "---"
+    }
+    , { 
+      "@id" : "http://environment.data.gov.uk/flood-monitoring/id/measures/L0401-level-stage-i-15_min-m" ,
+      "parameter" : "level" ,
+      "parameterName" : "Water Level" ,
+      "period" : 900 ,
+      "qualifier" : "Stage" ,
+      "unitName" : "m"
+    }
+     ] ,
+    "northing" : 386480 ,
+    "notation" : "L0401" ,
+    "riverName" : "River Sheaf" ,
+    "stageScale" : "http://environment.data.gov.uk/flood-monitoring/id/stations/L0401/stageScale" ,
+    "stationReference" : "L0401" ,
+    "status" : "http://environment.data.gov.uk/flood-monitoring/def/core/statusSuspended" ,
+    "wiskiID" : "L0401"
+  }
+  , { 
+    "@id" : "http://environment.data.gov.uk/flood-monitoring/id/stations/L0511" ,
+    "RLOIid" : "9038" ,
+    "catchmentName" : "Don and Rother" ,
+    "dateOpened" : "2000-04-19" ,
+    "easting" : 433668 ,
+    "label" : "Malinbridge" ,
+    "lat" : 53.40368 ,
+    "long" : -1.495054 ,
+    "measures" : [ { 
+      "@id" : "http://environment.data.gov.uk/flood-monitoring/id/measures/L0511-level-stage-i-15_min-m" ,
+      "parameter" : "level" ,
+      "parameterName" : "Water Level" ,
+      "period" : 900 ,
+      "qualifier" : "Stage" ,
+      "unitName" : "m"
+    }
+     ] ,
+    "northing" : 389771 ,
+    "notation" : "L0511" ,
+    "riverName" : "River Loxley" ,
+    "stageScale" : "http://environment.data.gov.uk/flood-monitoring/id/stations/L0511/stageScale" ,
+    "stationReference" : "L0511" ,
+    "status" : "http://environment.data.gov.uk/flood-monitoring/def/core/statusActive" ,
+    "wiskiID" : "L0511"
+  }
+  , { 
+    "@id" : "http://environment.data.gov.uk/flood-monitoring/id/stations/082732" ,
+    "easting" : 430350 ,
+    "gridReference" : "SK303840" ,
+    "label" : "Rainfall station" ,
+    "lat" : 53.352459 ,
+    "long" : -1.545506 ,
+    "measures" : [ { 
+      "@id" : "http://environment.data.gov.uk/flood-monitoring/id/measures/082732-rainfall-tipping_bucket_raingauge-t-15_min-mm" ,
+      "parameter" : "rainfall" ,
+      "parameterName" : "Rainfall" ,
+      "period" : 900 ,
+      "qualifier" : "Tipping Bucket Raingauge" ,
+      "unitName" : "mm"
+    }
+     ] ,
+    "northing" : 384050 ,
+    "notation" : "082732" ,
+    "stationReference" : "082732"
+  }
+  , { 
+    "@id" : "http://environment.data.gov.uk/flood-monitoring/id/stations/L0681" ,
+    "RLOIid" : "9328" ,
+    "catchmentName" : "Don and Rother" ,
+    "dateOpened" : "2007-03-20" ,
+    "easting" : 437596 ,
+    "gridReference" : "SK3759690078" ,
+    "label" : "Grimesthorpe" ,
+    "lat" : 53.406175 ,
+    "long" : -1.435939 ,
+    "measures" : [ { 
+      "@id" : "http://environment.data.gov.uk/flood-monitoring/id/measures/L0681-level-stage-i-15_min-m" ,
+      "parameter" : "level" ,
+      "parameterName" : "Water Level" ,
+      "period" : 900 ,
+      "qualifier" : "Stage" ,
+      "unitName" : "m"
+    }
+     ] ,
+    "northing" : 390078 ,
+    "notation" : "L0681" ,
+    "riverName" : "Bagley Dike" ,
+    "stageScale" : "http://environment.data.gov.uk/flood-monitoring/id/stations/L0681/stageScale" ,
+    "stationReference" : "L0681" ,
+    "status" : "http://environment.data.gov.uk/flood-monitoring/def/core/statusActive" ,
+    "town" : "Grimesthorpe" ,
+    "wiskiID" : "L0681"
+  }
+  , { 
+    "@id" : "http://environment.data.gov.uk/flood-monitoring/id/stations/L0691" ,
+    "RLOIid" : "9327" ,
+    "catchmentName" : "Don and Rother" ,
+    "dateOpened" : "2007-03-20" ,
+    "downstageScale" : "http://environment.data.gov.uk/flood-monitoring/id/stations/L0691/downstageScale" ,
+    "easting" : 439363 ,
+    "gridReference" : "SK3936387222" ,
+    "label" : "Sheffield Carr Brook Screen" ,
+    "lat" : 53.380377 ,
+    "long" : -1.409716 ,
+    "measures" : [ { 
+      "@id" : "http://environment.data.gov.uk/flood-monitoring/id/measures/L0691-level-downstage-i-15_min-m" ,
+      "parameter" : "level" ,
+      "parameterName" : "Water Level" ,
+      "period" : 900 ,
+      "qualifier" : "Downstream Stage" ,
+      "unitName" : "m"
+    }
+    , { 
+      "@id" : "http://environment.data.gov.uk/flood-monitoring/id/measures/L0691-level-stage-i-15_min-m" ,
+      "parameter" : "level" ,
+      "parameterName" : "Water Level" ,
+      "period" : 900 ,
+      "qualifier" : "Stage" ,
+      "unitName" : "m"
+    }
+     ] ,
+    "northing" : 387222 ,
+    "notation" : "L0691" ,
+    "riverName" : "Carr Brook" ,
+    "stageScale" : "http://environment.data.gov.uk/flood-monitoring/id/stations/L0691/stageScale" ,
+    "stationReference" : "L0691" ,
+    "status" : "http://environment.data.gov.uk/flood-monitoring/def/core/statusActive" ,
+    "town" : "Sheffield Carr Brook Screen" ,
+    "wiskiID" : "L0691"
+  }
+  , { 
+    "@id" : "http://environment.data.gov.uk/flood-monitoring/id/stations/L0422" ,
+    "RLOIid" : "9441" ,
+    "catchmentName" : "Don and Rother" ,
+    "dateOpened" : "2021-07-23" ,
+    "easting" : 436123 ,
+    "gridReference" : "SK3612384420" ,
+    "label" : "Sheffield Meersbrook" ,
+    "lat" : 53.355423 ,
+    "long" : -1.458739 ,
+    "measures" : [ { 
+      "@id" : "http://environment.data.gov.uk/flood-monitoring/id/measures/L0422-level-stage-i-15_min-m" ,
+      "parameter" : "level" ,
+      "parameterName" : "Water Level" ,
+      "period" : 900 ,
+      "qualifier" : "Stage" ,
+      "unitName" : "m"
+    }
+     ] ,
+    "northing" : 384420 ,
+    "notation" : "L0422" ,
+    "riverName" : "Meers Brook" ,
+    "stageScale" : "http://environment.data.gov.uk/flood-monitoring/id/stations/L0422/stageScale" ,
+    "stationReference" : "L0422" ,
+    "status" : "http://environment.data.gov.uk/flood-monitoring/def/core/statusActive" ,
+    "town" : "Sheffield Meersbrook" ,
+    "wiskiID" : "L0422"
+  }
+   ]
+}
+
